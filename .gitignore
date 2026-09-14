@@ -1,0 +1,21 @@
+# Private captures and runtime state are kept outside this repository.
+/private/
+/runtime/
+/captures/
+**/raw/
+.env
+.env.*
+*.pem
+*.key
+*.log
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+node_modules/
+.DS_Store
+Thumbs.db
