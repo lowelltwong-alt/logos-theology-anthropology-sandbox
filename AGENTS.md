@@ -1,5 +1,8 @@
 # AGENTS.md
 
+**Archived 2026-12-09.** Do not work here. The study moved to
+`logos-doctrine-genealogy/studies/westminster_scripture` (T790).
+
 Instructions for Codex, Cursor, Claude and any other AI agent working in this repository.
 
 ## Read first

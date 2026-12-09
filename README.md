@@ -1,5 +1,11 @@
 # Scripture and Interpretation Sandbox
 
+> **Moved and archived (2026-12-09).** This study now lives in
+> [`logos-doctrine-genealogy/studies/westminster_scripture`](https://github.com/lowelltwong-alt/logos-doctrine-genealogy/tree/main/studies/westminster_scripture),
+> on the owner's decision to consolidate the Logos family into four Logos repos plus AIRCA
+> (T790, doctrine-genealogy PR #11). This repository is read-only and kept for history.
+> Start at the [Logos front door](https://github.com/lowelltwong-alt/logos-governance-architecture).
+
 An independent theological-anthropology research sandbox for one deep study of Westminster's account of Scripture and interpretation, connected to studies of earlier alternatives and later reception.
 
 **PUBLIC SILVER SANDBOX:** provisional, reversible, non-canonical, non-authoritative, not gold or reviewed-gold, not church- or theologian-community-approved, not a completed translation, correction-inviting and revocable.
